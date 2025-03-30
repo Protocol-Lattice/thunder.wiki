@@ -48,4 +48,4 @@ Before proceeding with the installation, please ensure that you have the followi
 	- [x] Installation
 	  ```bash
 	  github.com/golang/mock/gomock
-          ```
+	  ```
