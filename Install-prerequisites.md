@@ -44,3 +44,8 @@ Before proceeding with the installation, please ensure that you have the followi
 	  ```bash
 	  source ~/.bashrc
 	  ```  
+- **GoMock:**
+	- [x] Installation
+	  ```bash
+	  github.com/golang/mock/gomock
+          ```
